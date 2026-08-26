@@ -23,7 +23,8 @@ Built to ease the effects of prolonged phone use by helping users maintain healt
 
 ```
 smart-phone-holder/
-├── smart_phone_holder.ino
+├── smart_phone_holder
+│   ├──smart_phone_holder.ino
 └── README.md
 ```
 
